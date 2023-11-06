@@ -6,8 +6,8 @@
 Welcome to the GUIHomes Wiki. Hopefully this wiki will cover all, or most, commonly asked questions, data files and plugin usage information.
 
 ## Contents
-1. [Installation](Installation.md)
-2. [Usage](Usage.md)
-3. [Commands](Commands.md)
-4. [Data Files](Data-Files.md)
-5. [Permissions](Permissions.md)
+1. [Installation](Installation)
+2. [Usage](Usage)
+3. [Commands](Commands)
+4. [Data Files](Data-Files)
+5. [Permissions](Permissions)

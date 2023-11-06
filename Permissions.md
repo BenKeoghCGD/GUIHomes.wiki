@@ -10,4 +10,4 @@
 
 *Individual Icons only need to be assigned via permission when the icon material is part of an existing icon group.
 
-**Icon Groups are specified in the [Languages.yml](Data-Files.md) file.
+**Icon Groups are specified in the [Languages.yml](Data-Files) file.

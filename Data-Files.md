@@ -1,8 +1,8 @@
 ## Data Files
 ### Contents
-1. [Plugin Configuration (Config.yml)](#Config.yml)
-2. [Homes Configuration (Homes.yml)](#Homes.yml)
-3. [Message Configuration (Language.yml)](#Language.yml)
+1. [Plugin Configuration (Config.yml)](#configyml)
+2. [Homes Configuration (Homes.yml)](#homesyml)
+3. [Message Configuration (Language.yml)](#languageyml)
 
 ### Config.yml
 | Configuration Section | Description                                                                                                                                |  Value  |                          Example                          |

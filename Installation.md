@@ -6,6 +6,6 @@ Installing GUIHomes is as simple as 1, 2, 3;
 
 This process will create two folders, `GUIHomes` and `AxiusCore`;
 Within the relevant folder you will find;
-- Config.yml - [see configuration information](Data-Files.md).
-- Homes.yml - [see configuration information](Data-Files.md).
-- Language.yml - [see configuration information](Data-Files.md).
+- Config.yml - [see configuration information](Data-Files).
+- Homes.yml - [see configuration information](Data-Files).
+- Language.yml - [see configuration information](Data-Files).
